@@ -1,4 +1,4 @@
-CodeAlpha Tasks
+CodeAlpha Tasks-
 This repository contains the web development projects completed as part of the CodeAlpha internship program. Each folder represents a standalone full-stack or frontend application built to demonstrate modern web development practices.
 ---
 Repository Structure
