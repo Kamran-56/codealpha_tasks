@@ -16,10 +16,10 @@ Key Features:
 Product catalog browsing with clean UI cards and categories
 Interactive shopping cart management (add, remove, and update item quantities)
 Responsive design tailored for both desktop and mobile viewports
-Tech Stack: HTML, CSS, JavaScript (update with your specific framework/libraries if applicable, e.g., React, Tailwind CSS)
+Tech Stack: frontend (HTML, CSS, JS), backend (Node.js, Express), authentication (bcryptjs, express-session), and database (SQLite).
 ---
 2. Nex-Meet (`./nex-meet`)
-A full-stack real-time communication and virtual meeting platform split into dedicated `frontend` and `backend` services.
+A full-stack real-time video conferencing and chattting platform split into dedicated `frontend` and `backend` services.
 Key Features:
 Frontend (`nex-meet/frontend`): Interactive meeting rooms, user interface controls for audio/video, and seamless room creation/joining flows.
 Backend (`nex-meet/backend`): Server-side API, real-time signaling/WebSocket connections, and room/session management.
