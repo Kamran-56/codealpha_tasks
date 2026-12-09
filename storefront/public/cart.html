@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart — My Store</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">My Store</a>
+      <nav>
+        <a href="index.html">Catalog</a>
+        <a href="cart.html" class="active" id="nav-cart">Cart (0)</a>
+        <a href="account.html" id="nav-account">Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-head">
+      <h1>Shopping Cart</h1>
+    </div>
+    <div id="cart-message"></div>
+    <div class="cart-layout">
+      <div id="cart-items"></div>
+      <div class="summary-box">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="subtotal">$0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span>Free</span>
+        </div>
+        <div class="summary-row summary-total">
+          <span>Total</span>
+          <span id="total">$0.00</span>
+        </div>
+        <form id="checkout-form" style="margin-top: 24px;">
+          <div class="form-group">
+            <label for="address">Shipping Address</label>
+            <textarea id="address" rows="3" required placeholder="Street address, city, postal code"></textarea>
+          </div>
+          <button type="submit" class="btn" style="width: 100%;" id="checkout-btn">Place Order</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account — My Store</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">My Store</a>
+      <nav>
+        <a href="index.html">Catalog</a>
+        <a href="cart.html" id="nav-cart">Cart (0)</a>
+        <a href="account.html" class="active" id="nav-account">Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="account-message"></div>
+    <div id="auth-view" class="auth-grid" style="display: none;">
+      <div class="summary-box">
+        <h2 style="font-family: Georgia, serif; font-weight: normal; margin-bottom: 20px;">Sign In</h2>
+        <form id="login-form">
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="login-email" required>
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="login-password" required>
+          </div>
+          <button type="submit" class="btn">Sign In</button>
+        </form>
+      </div>
+
+      <div class="summary-box">
+        <h2 style="font-family: Georgia, serif; font-weight: normal; margin-bottom: 20px;">Create Account</h2>
+        <form id="register-form">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="reg-name" required>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="reg-email" required>
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="reg-password" required>
+          </div>
+          <button type="submit" class="btn">Register</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="profile-view" style="display: none;">
+      <div class="page-head">
+        <h1 id="welcome-title">Account</h1>
+        <button class="btn-outline" id="logout-btn">Sign Out</button>
+      </div>
+      <h2 style="font-family: Georgia, serif; font-weight: normal; font-size: 20px; margin-bottom: 16px;">Order History</h2>
+      <div id="orders-list"></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
